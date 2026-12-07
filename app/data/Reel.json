@@ -1,0 +1,39 @@
+{
+  "section": {
+    "title": "Watch our reels",
+    "text": "Short clips showing our work, our team and how we do things."
+  },
+  "reels": [
+    {
+      "id": 1,
+      "title": "3 Things NOT to do",
+      "mp4": "/vid/v1.mp4"
+    },
+    {
+      "id": 2,
+      "title": "But I changed Jobs",
+      "mp4": "/vid/v2.mp4"
+     
+    },
+    {
+      "id": 3,
+      "title": "Buy Now Pay Later",
+      "mp4": "/vid/v3.mp4"
+    },
+    {
+      "id": 4,
+      "title": "Many Hats Video Clip",
+      "mp4": "/vid/v4.mp4"
+    },
+    {
+      "id": 5,
+      "title": "Cornerstone Flex",
+      "mp4": "/vid/v5.mp4"
+    },
+    {
+      "id": 6,
+      "title": "Getting a 2nd opinion",
+      "mp4": "/vid/v6.mp4"
+    }
+  ]
+}
