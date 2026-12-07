@@ -71,7 +71,7 @@ export default function Footer() {
         {/* Columns */}
         <div className="mt-14 grid gap-12 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr]">
           <div>
-            <BrandLogo className="h-10" priority={false} />
+            <BrandLogo />
             <p className="mt-6 font-display text-2xl font-bold">{site.name}</p>
             <p className="mt-1 text-sm text-brand-blush">
               {site.title} · {site.company}

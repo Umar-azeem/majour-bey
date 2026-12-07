@@ -256,7 +256,7 @@ function NavigationMenuDemo() {
               </div>
             </SheetContent>
           </Sheet>
-          <BrandLogo className="h-7 sm:h-9" />
+          <BrandLogo  />
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
@@ -279,7 +279,7 @@ function NavigationMenuDemo() {
         {/* Desktop */}
         <div className="hidden lg:flex items-center gap-6 xl:gap-8">
           <div className="flex items-center gap-4">
-            <BrandLogo className="h-9 xl:h-10" />
+            <BrandLogo  />
             <Link
               href="/about"
               className="hidden border-l border-white/25 pl-4 leading-tight text-white 2xl:block"
