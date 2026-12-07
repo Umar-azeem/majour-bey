@@ -175,7 +175,7 @@ function NavigationMenuDemo() {
               <div className="flex h-20 items-center border-b border-white/10 px-5">
                 {/* closes the menu when the logo is tapped */}
                 <div onClick={() => setIsOpen(false)}>
-                  <BrandLogo  />
+                  <BrandLogo className="h-10 w-auto" priority={false} />
                 </div>
               </div>
               <nav className="flex flex-col gap-1 p-4">
@@ -256,7 +256,7 @@ function NavigationMenuDemo() {
               </div>
             </SheetContent>
           </Sheet>
-          <BrandLogo  />
+          <BrandLogo className="h-10 w-auto" priority={false} />
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
@@ -279,7 +279,7 @@ function NavigationMenuDemo() {
         {/* Desktop */}
         <div className="hidden lg:flex items-center gap-6 xl:gap-8">
           <div className="flex items-center gap-4">
-            <BrandLogo  />
+            <BrandLogo className="h-10 w-auto" priority={false} />
             <Link
               href="/about"
               className="hidden border-l border-white/25 pl-4 leading-tight text-white 2xl:block"
