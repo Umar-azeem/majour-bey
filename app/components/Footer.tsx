@@ -1,13 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUp, Mail, MapPin, MessageSquare, Phone, PhoneCall } from "lucide-react";
+import {
+  ArrowUp,
+  Mail,
+  MapPin,
+  MessageSquare,
+  Phone,
+  PhoneCall,
+} from "lucide-react";
 import FooterText from "./FooterText";
 import BrandButton from "./shared/BrandButton";
 import BrandLogo from "./shared/BrandLogo";
 import Reveal from "./shared/Reveal";
 import SocialLinks from "./shared/SocialLinks";
-import { applyLink, messageMeHref, site } from "@/app/data/site-config";
+import {  messageMeHref, site } from "@/app/data/site-config";
 
 const quickLinks = [
   { href: "/", label: "Home" },
@@ -25,8 +32,18 @@ export default function Footer() {
   };
 
   const contactRows = [
-    { icon: Phone, label: "Phone", value: site.phone.display, href: site.phone.href },
-    { icon: Mail, label: "Email", value: site.email.display, href: site.email.href },
+    {
+      icon: Phone,
+      label: "Phone",
+      value: site.phone.display,
+      href: site.phone.href,
+    },
+    {
+      icon: Mail,
+      label: "Email",
+      value: site.email.display,
+      href: site.email.href,
+    },
   ];
 
   return (
@@ -48,7 +65,6 @@ export default function Footer() {
             </h2>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            
             <BrandButton
               href={messageMeHref}
               variant="outlineLight"
@@ -71,7 +87,8 @@ export default function Footer() {
         {/* Columns */}
         <div className="mt-14 grid gap-12 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr]">
           <div>
-<BrandLogo className="h-10 w-auto" priority={false} />            <p className="mt-6 font-display text-2xl font-bold">{site.name}</p>
+            <BrandLogo className="h-10 w-auto" priority={false} />{" "}
+            <p className="mt-6 font-display text-2xl font-bold">{site.name}</p>
             <p className="mt-1 text-sm text-brand-blush">
               {site.title} · {site.company}
             </p>
@@ -89,12 +106,17 @@ export default function Footer() {
             <ul className="space-y-4 text-sm">
               {contactRows.map(({ icon: Icon, label, value, href }) => (
                 <li key={label}>
-                  <a href={href} className="group flex items-start gap-3 transition-colors hover:text-brand-blush">
+                  <a
+                    href={href}
+                    className="group flex items-start gap-3 transition-colors hover:text-brand-blush"
+                  >
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/10 transition-colors duration-300 group-hover:bg-white group-hover:text-brand">
                       <Icon className="h-4 w-4" />
                     </span>
                     <span>
-                      <span className="block text-[11px] uppercase tracking-wider text-white/45">{label}</span>
+                      <span className="block text-[11px] uppercase tracking-wider text-white/45">
+                        {label} 
+                      </span>
                       <span className="break-all font-medium">{value}</span>
                     </span>
                   </a>
@@ -111,7 +133,9 @@ export default function Footer() {
                     <MapPin className="h-4 w-4" />
                   </span>
                   <span>
-                    <span className="block text-[11px] uppercase tracking-wider text-white/45">Office</span>
+                    <span className="block text-[11px] uppercase tracking-wider text-white/45">
+                      Office
+                    </span>
                     <span className="font-medium">
                       {site.address.line1}
                       <br />

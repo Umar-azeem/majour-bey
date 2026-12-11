@@ -75,6 +75,8 @@ export const site = {
     linkedin: "https://www.linkedin.com/in/majourbey",
     instagram: "https://www.instagram.com/mb_mortgage/",
     facebook: "https://www.facebook.com/majourbeymortgage/",
+    zillow: "https://www.zillow.com/lender-profile/majourpbey/#skip-topnav-target",
+
   },
 
   // Secure online application. Not supplied yet: set NEXT_PUBLIC_APPLICATION_URL
